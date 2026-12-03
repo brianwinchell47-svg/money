@@ -1,0 +1,29 @@
+{
+  "reddit": [
+    {
+      "subreddit": "referralcodes",
+      "enabled": true,
+      "cooldown_days": 30,
+      "title_format": "[{program}] {bonus}",
+      "flair_text": null,
+      "rules_checked": false,
+      "notes": "Read the sidebar and pinned rules before enabling. Set rules_checked to true once the title format and cooldown match them."
+    }
+  ],
+  "manual": [
+    {
+      "name": "referralcodes.com",
+      "submit_url": "https://referralcodes.com/",
+      "notes": "Log in, find the program's page and add your code there."
+    },
+    {
+      "name": "Refermate",
+      "submit_url": "https://refermate.com/",
+      "notes": "Log in, find the program's page and add your code there."
+    }
+  ],
+  "global": {
+    "min_minutes_between_posts": 10,
+    "max_posts_per_run": 5
+  }
+}

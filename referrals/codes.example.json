@@ -1,0 +1,12 @@
+{
+  "codes": [
+    {
+      "program": "ExampleBank",
+      "code": "ABC123",
+      "link": "https://examplebank.com/r/ABC123",
+      "bonus": "$50 for you and me after your first direct deposit",
+      "expires": "2027-06-30",
+      "notes": "Must be a new customer."
+    }
+  ]
+}
